@@ -339,7 +339,7 @@ http://103.135.253.32:8080/Jalsha_movies-HD/index.m3u8
 #http://198.195.239.50:8095/jalshaMovies/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AsimDipto/Logo-box/refs/heads/main/India/jalsha-movies-hd-in.png" group-title="Movies" tvg-server="Server 1", JALSHA MOVIES HD 2
-http://rgkkw.live:8080/live/531570/21DFDC/98884.ts
+
 
 #EXTINF:-1 tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Colors_Bangla_Cinema.png" group-title="Movies" tvg-server="Server 1", Colors Bangla Cinema
 #https://livetv.shamon-cable.net:8443/Colors-bangla-cinema/index.m3u8
@@ -349,14 +349,14 @@ http://live.balajibroadband.com:3500/live/1657.m3u8
 
 #EXTINF:-1 tvg-id="ZeeBanglaSonar.in" tvg-name="Zee Bangla Sonar" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG00287G7K.png",Zee Bangla Sonar
 #https://toffee.aliflaila.live/channel/40.m3u8
-http://filex.me:8080/live/03098001921RDB/03098001921RDB/955393.ts
-http://103.135.253.32:8080/ZEE-BANGLA-CINEMA/index.m3u8
-http://198.195.239.50:8095/ZEE.BANGLA.CINEMA/index.m3u8
+#http://filex.me:8080/live/03098001921RDB/03098001921RDB/955393.ts
+#http://103.135.253.32:8080/ZEE-BANGLA-CINEMA/index.m3u8
+#http://198.195.239.50:8095/ZEE.BANGLA.CINEMA/index.m3u8
 https://d1g8wgjurz8via.cloudfront.net/bpk-tv/ColorsHD/default/master2.m3u8
 
 #EXTINF:-1 tvg-id="StarMovies.in@HD" tvg-logo="https//xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_MOVIES/images/LOGO_HD/image.png" group-title="Movies" tvg-server="Server 1", STAR MOVIES HD
 #http://198.195.239.50:8095/STAR.MOVIES.HD/index.m3u8
-http://bigdonkeyfanz.com:8080/live/MAGGCG2TS7X/BYE88C8Z/33618.ts
+
 
 
 #EXTINF:-1 tvg-logo="http://LOGO-iptvpro.com/LOGO/SKYUK/stargold_uk.png" group-title="Indian" tvg-server="Server 1", STAR GOLD HD
@@ -705,7 +705,7 @@ http://198.195.239.50:8095/SONY.SPORTS.4/index.m3u8
 
 #EXTINF:-1 tvg-id="sony_sports_5_hd" tvg-logo="http://monirul.bro.bd/assets/images/sony sports 5 hd.png" group-title="Sports",SONY SPORTS 5 HD
 http://filex.me:8080/live/03098001921RDB/03098001921RDB/453435.ts
-http://live.balajibroadband.com:3500/live/155.m3u8
+http://live.balajibroadband.com:3500/live/525.m3u8
 https://drk6xq0vhn.gpcdn.net/live/ten_5_hd_720/index.m3u8
 http://198.195.239.50:8095/SONY-SPORTS.5HD/index.m3u8
 #https://stream.ottplus.bd/live/ten_5_hd_abr/index.m3u8
