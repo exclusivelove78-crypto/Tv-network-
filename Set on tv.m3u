@@ -944,7 +944,7 @@ https://iframe.rumsport11.site/chunks.m3u8?is_vip=false&token=a236dd2f707f0ced03
 https://iframe.rumsport11.site/chunks.m3u8?is_vip=false&token=a236dd2f707f0ced03aee7eee755f9031326c26b&url=https%3A%2F%2Flivecdn-tc-livestream.rumsport10.live%2Fsla%2F1-6a9c3591cf074f0d50aa5c2e%2Fchunks.m3u8&verify=1790769600-UsDwfWOU99ZekZzEZo%2BryNAsByp68PQv2A3IMjGDTfw%3D
 #----
 #name: Crichd 24/7 live channels
-#last update time: 10:32:21 AM 08-12-2026
+#last update time: 12:02:25 AM 09-12-2026
 #----
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/srhady/CricketLive/main/posters/Nepal%20vs%20Canada.png" group-title="ICC Cricket World Cup League Two 2023-27", Nepal vs Canada - CricGo 6
@@ -987,7 +987,7 @@ https://playerso.top/embed2.php?id=crich2
 # name: SonyLiv Matches Full Data
 #----
 
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030263/1795892986628325_ISL_Kerala_Blasters_vs_Churchill_Brothers_live_landscape_thumb.jpg" group-title="Live Sports",Kerala Blasters FC vs Churchill Brothers FC - MG Indian Super League 2026-27
-https://sonydaimenew.akamaized.net/hls/live/2120303/footlive0612/ENG/master.m3u8?hdnea=exp=1796611321~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=18e6bfb7840e05a859e7db7c4e6d4a3d7e45e773624892f232e084a6b27f1853
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611721532195_DP-World_27_Nedbank-Golf-Challenge_Day4_landscape_thumb.jpg" group-title="Live Sports",Nedbank Golf Challenge - Day 4 - DP World Tour
-https://sonydaimenew.akamaized.net/hls/live/2120308/Golf_Ned0612/ENG/master.m3u8?hdnea=exp=1796611322~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=c317164262853e8d2e26d764fe106477cf46095234a675d0965f311f11e3299f
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795613461477706_UCL26_Villarreal-CF-vs-Sabah-FC_live_landscape_thumb.jpg" group-title="Live Sports",Villarreal CF vs Sabah FC - UEFA Champions League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2120302/Footlive0812/ENG/master.m3u8?hdnea=exp=1796802229~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=0212942c76939f58fd7211328a30c8dd9504abc537df4509d335354b45cb50d7
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030015/1795611690867706_UCL26_Viking-FK-vs-Feyenoord_live_landscape_thumb.jpg" group-title="Live Sports",Viking FK vs Feyenoord - UEFA Champions League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2120301/Footlive0812/ENG/master.m3u8?hdnea=exp=1796802229~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=0212942c76939f58fd7211328a30c8dd9504abc537df4509d335354b45cb50d7
