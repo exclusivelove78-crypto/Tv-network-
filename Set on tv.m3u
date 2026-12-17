@@ -946,7 +946,7 @@ https://iframe.rumsport11.site/chunks.m3u8?is_vip=false&token=a236dd2f707f0ced03
 https://iframe.rumsport11.site/chunks.m3u8?is_vip=false&token=a236dd2f707f0ced03aee7eee755f9031326c26b&url=https%3A%2F%2Flivecdn-tc-livestream.rumsport10.live%2Fsla%2F1-6a9c3591cf074f0d50aa5c2e%2Fchunks.m3u8&verify=1790769600-UsDwfWOU99ZekZzEZo%2BryNAsByp68PQv2A3IMjGDTfw%3D
 #----
 #name: Crichd 24/7 live channels
-#last update time: 11:32:26 AM 17-12-2026
+#last update time: 06:32:19 PM 17-12-2026
 #----
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/srhady/CricketLive/main/posters/Nepal%20vs%20Canada.png" group-title="ICC Cricket World Cup League Two 2023-27", Nepal vs Canada - CricGo 6
@@ -989,5 +989,5 @@ https://playerso.top/embed2.php?id=crich2
 # name: SonyLiv Matches Full Data
 #----
 
-#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031034/1797141624427820_AWCU19_15Dec_Bangladesh_vs_UAE_live_landscape_thumb.jpg" group-title="Live Sports",Bangladesh vs UAE - DP World Women's U19 Asia Cup 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797450141~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=aeb097b98c63f2cc0ba1318d37c847853d37051e13c5f858c3a61d612cd39451
+#EXTINF:-1 tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796298317148168_ISL26_MumbaiCityFCvs_MBSG_landscape_thumb.jpg" group-title="Live Sports",Mumbai City FC vs Mohun Bagan Super Giant - MG Indian Super League 2026-27
+https://sonydaimenew.akamaized.net/hls/live/2120307/Footlive1712/ENG/master.m3u8?hdnea=exp=1797560035~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=769c6a9af1f15e011aad041d9c2061b41b3ef0aa7a6faafafec9650ac09d05b7
