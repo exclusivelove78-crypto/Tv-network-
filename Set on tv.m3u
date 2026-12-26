@@ -231,25 +231,22 @@ http://live.balajibroadband.com:3500/live/317.m3u8
 #http://103.151.61.12/Star_Jalsha/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AsimDipto/Logo-box/refs/heads/main/India/zee-bangla-hd-in.png" group-title="Indian" tvg-server="Server 1", ZEE Bangla HD 0
-https://tvsen6.aynaott.com/ZeeBangla/tracks-v1a1/mono.ts.m3u8
-http://198.195.239.50:8095/zeeBangla/tracks-v1a1/mono.m3u8
+http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/98881.ts
 
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AsimDipto/Logo-box/refs/heads/main/India/zee-bangla-hd-in.png" group-title="Indian" tvg-server="Server 1", ZEE Bangla HD 1
 https://drk6xq0vhn.gpcdn.net/live/zee_bangla_720/index.m3u8
-https://stream.ottplus.bd/live/zee_bangla_abr/live/zee_bangla_720/chunks.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AsimDipto/Logo-box/refs/heads/main/India/zee-bangla-hd-in.png" group-title="Indian" tvg-server="Server 1", ZEE Bangla HD 2
-https://livetv.shamon-cable.net:8443/ZEE-Bangla/index.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/AsimDipto/Logo-box/refs/heads/main/India/zee-bangla-hd-in.png" group-title="Indian" tvg-server="Server 1", ZEE Bangla HD 3
-https://tvsen6.aynaott.com/ZeeBangla/index.m3u8
+
 
 
 #EXTINF:-1 tvg-id="ATN.Colors.Bangla.ca" tvg-logo="https://i.postimg.cc/cL3LpQcH/Colors-Bangla-HD.png" group-title="Drama" tvg-server="Server 1", COLORS BANGLA HD 0
 http://premiumtvs.space:80/live/1Aoen7elp5/IgMJ60tmAa/98882.ts
-https://tvsen5.aynaott.com/u3LkNQ7UHhFX/index.m3u8
 #http://198.195.239.50:8095/colorsBangla/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="ATN.Colors.Bangla.ca" tvg-logo="https://i.postimg.cc/cL3LpQcH/Colors-Bangla-HD.png" group-title="Drama" tvg-server="Server 1", COLORS BANGLA HD
@@ -262,10 +259,7 @@ http://live.balajibroadband.com:3500/live/756.m3u8
 #http://103.159.180.34:5001/live/1669.m3u8
 
 #EXTINF:-1 tvg-id="SonyAath.in@SD" tvg-logo="https://raw.githubusercontent.com/AsimDipto/Logo-box/refs/heads/main/India/sony-aath-in.png" group-title="Indian" tvg-server="Server 1", Sony AATH
-http://27.124.71.27/Sony_Aath/index.m3u8
-#https://sony.dongobd247.workers.dev/stream.m3u8?id=1000009255|referer=https://playyonogames.in/sliv/stream.m3u8?id=1000009255
-#http://198.195.239.50:8095/sonyAath/tracks-v1a1/mono.m3u8
-http://103.165.93.31:8095/sonyAath/tracks-v1a1/mono.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w.m3u8
 
 #EXTINF:-1 tvg-id="SonyAath.in@SD" tvg-logo="https://raw.githubusercontent.com/AsimDipto/Logo-box/refs/heads/main/India/sony-aath-in.png" group-title="Indian" tvg-server="Server 1", Sony AATH 0
 http://live.balajibroadband.com:3500/live/697.m3u8
@@ -346,8 +340,7 @@ http://maxotts.maxdigitaltv.com/x-media/C103/master.m3u8
 http://premiumtvs.space/live/1Aoen7elp5/IgMJ60tmAa/9375.ts
 
 #EXTINF:-1 tvg-id="StarGold2.in@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a1/Star_Gold_2_HD_2020.svg/revision/latest/scale-to-width-down/250?cb=20211215235613" group-title="Movies" tvg-server="Server 1", Star Gold 2 HD
-#http://66.102.126.10:8000/play/a00g/index.m3u8
-http://live.balajibroadband.com:3500/live/3096.m3u8
+
 
 #EXTINF:-1 tvg-id="StarGoldSelect.in@HD" tvg-logo="https://i.imgur.com/U7eiuqv.png" group-title="Movies" tvg-server="Server 1", Star Gold Select HD
 http://103.213.31.99/iptvlivestream/netSTARGOLDSELECTHD1500.stream/playlist.m3u8
